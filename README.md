@@ -1,6 +1,8 @@
+> **Recovered project:** This repository was recovered from my previously banned GitHub account [@ShubhamKumarSahu-svg](https://github.com/ShubhamKumarSahu-svg) and is now maintained by [@ershubhamkrsahu](https://github.com/ershubhamkrsahu).
+
 # <div align="center">💰 MERN Fullstack Expense Tracker</div>
 
-> **Live demo:** [https://mern-expense-tracker-frontend-ershubhamkrsahu.vercel.app](https://mern-expense-tracker-frontend-ershubhamkrsahu.vercel.app)
+> **Live demo:** [https://mern-expense-tracker-frontend-ershu.vercel.app](https://mern-expense-tracker-frontend-ershu.vercel.app)
 
 
 <div align="center">
@@ -134,7 +136,7 @@ The MERN Fullstack Expense Tracker is designed to help individuals take control 
 ## 📁 Project Structure
 
 ```
-Fullstack-MERN-Expense-Tracker/
+MERN-Fullstack-Expense-Tracker/
 ├── BackEnd/                          # Backend API Server
 │   ├── config/
 │   │   └── db.js                     # MongoDB connection
@@ -206,8 +208,8 @@ Before you begin, ensure you have the following installed:
 #### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/ershubhamkrsahu/Fullstack-MERN-Expense-Tracker.git
-cd Fullstack-MERN-Expense-Tracker
+git clone https://github.com/ershubhamkrsahu/MERN-Fullstack-Expense-Tracker.git
+cd MERN-Fullstack-Expense-Tracker
 ```
 
 #### 2. Backend Setup
@@ -524,8 +526,8 @@ vercel --prod
 
 ```bash
 # Clone and setup
-git clone https://github.com/ershubhamkrsahu/Fullstack-MERN-Expense-Tracker.git
-cd Fullstack-MERN-Expense-Tracker
+git clone https://github.com/ershubhamkrsahu/MERN-Fullstack-Expense-Tracker.git
+cd MERN-Fullstack-Expense-Tracker
 
 # Install dependencies for both backend and frontend
 cd BackEnd && npm install
@@ -803,9 +805,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 | 🚀 **Live Demo**     | [Coming Soon]                                                                                        | Try the application online       |
 | 📖 **Backend Docs**  | [Backend README](./BackEnd/README.md)                                                                | API documentation and setup      |
 | 📖 **Frontend Docs** | [Frontend README](./FrontEnd/README.md)                                                              | UI components and configuration  |
-| 🐛 **Issues**        | [GitHub Issues](https://github.com/ershubhamkrsahu/Fullstack-MERN-Expense-Tracker/issues)           | Bug reports and feature requests |
-| 💬 **Discussions**   | [GitHub Discussions](https://github.com/ershubhamkrsahu/Fullstack-MERN-Expense-Tracker/discussions) | Community Q&A and ideas          |
-| 📋 **Project Board** | [GitHub Projects](https://github.com/ershubhamkrsahu/Fullstack-MERN-Expense-Tracker/projects)       | Development roadmap              |
+| 🐛 **Issues**        | [GitHub Issues](https://github.com/ershubhamkrsahu/MERN-Fullstack-Expense-Tracker/issues)           | Bug reports and feature requests |
+| 💬 **Discussions**   | [GitHub Discussions](https://github.com/ershubhamkrsahu/MERN-Fullstack-Expense-Tracker/discussions) | Community Q&A and ideas          |
+| 📋 **Project Board** | [GitHub Projects](https://github.com/ershubhamkrsahu/MERN-Fullstack-Expense-Tracker/projects)       | Development roadmap              |
 
 ---
 

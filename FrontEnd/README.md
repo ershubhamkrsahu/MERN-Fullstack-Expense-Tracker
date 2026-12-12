@@ -179,8 +179,8 @@ FrontEnd/
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/ershubhamkrsahu/Fullstack-MERN-Expense-Tracker.git
-   cd Fullstack-MERN-Expense-Tracker/FrontEnd
+   git clone https://github.com/ershubhamkrsahu/MERN-Fullstack-Expense-Tracker.git
+   cd MERN-Fullstack-Expense-Tracker/FrontEnd
    ```
 
 2. **Install dependencies**
