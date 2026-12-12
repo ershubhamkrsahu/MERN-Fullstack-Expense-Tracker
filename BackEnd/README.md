@@ -101,7 +101,7 @@ BackEnd/
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/NhanPhamThanh-IT/Fullstack-MERN-Expense-Tracker.git
+   git clone https://github.com/ershubhamkrsahu/Fullstack-MERN-Expense-Tracker.git
    cd Fullstack-MERN-Expense-Tracker/BackEnd
    ```
 
@@ -425,9 +425,9 @@ This project is licensed under the ISC License - see the [LICENSE](../LICENSE) f
 
 ## 👨‍💻 Author
 
-**Nhan Pham Thanh**
+**ershubhamkrsahu**
 
-- GitHub: [@NhanPhamThanh-IT](https://github.com/NhanPhamThanh-IT)
+- GitHub: [@NhanPhamThanh-IT](https://github.com/ershubhamkrsahu)
 
 ## 🙏 Acknowledgments
 

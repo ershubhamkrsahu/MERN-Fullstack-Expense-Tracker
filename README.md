@@ -203,7 +203,7 @@ Before you begin, ensure you have the following installed:
 #### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/NhanPhamThanh-IT/Fullstack-MERN-Expense-Tracker.git
+git clone https://github.com/ershubhamkrsahu/Fullstack-MERN-Expense-Tracker.git
 cd Fullstack-MERN-Expense-Tracker
 ```
 
@@ -521,7 +521,7 @@ vercel --prod
 
 ```bash
 # Clone and setup
-git clone https://github.com/NhanPhamThanh-IT/Fullstack-MERN-Expense-Tracker.git
+git clone https://github.com/ershubhamkrsahu/Fullstack-MERN-Expense-Tracker.git
 cd Fullstack-MERN-Expense-Tracker
 
 # Install dependencies for both backend and frontend
@@ -736,9 +736,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👨‍💻 Author & Maintainer
 
-**Nhan Pham Thanh**
+**ershubhamkrsahu**
 
-- 🐙 **GitHub**: [@NhanPhamThanh-IT](https://github.com/NhanPhamThanh-IT)
+- 🐙 **GitHub**: [@NhanPhamThanh-IT](https://github.com/ershubhamkrsahu)
 - 💼 **LinkedIn**: [Your LinkedIn Profile]
 - 🌐 **Portfolio**: [Your Portfolio Website]
 - 📧 **Email**: [your.email@example.com]
@@ -800,9 +800,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 | 🚀 **Live Demo**     | [Coming Soon]                                                                                        | Try the application online       |
 | 📖 **Backend Docs**  | [Backend README](./BackEnd/README.md)                                                                | API documentation and setup      |
 | 📖 **Frontend Docs** | [Frontend README](./FrontEnd/README.md)                                                              | UI components and configuration  |
-| 🐛 **Issues**        | [GitHub Issues](https://github.com/NhanPhamThanh-IT/Fullstack-MERN-Expense-Tracker/issues)           | Bug reports and feature requests |
-| 💬 **Discussions**   | [GitHub Discussions](https://github.com/NhanPhamThanh-IT/Fullstack-MERN-Expense-Tracker/discussions) | Community Q&A and ideas          |
-| 📋 **Project Board** | [GitHub Projects](https://github.com/NhanPhamThanh-IT/Fullstack-MERN-Expense-Tracker/projects)       | Development roadmap              |
+| 🐛 **Issues**        | [GitHub Issues](https://github.com/ershubhamkrsahu/Fullstack-MERN-Expense-Tracker/issues)           | Bug reports and feature requests |
+| 💬 **Discussions**   | [GitHub Discussions](https://github.com/ershubhamkrsahu/Fullstack-MERN-Expense-Tracker/discussions) | Community Q&A and ideas          |
+| 📋 **Project Board** | [GitHub Projects](https://github.com/ershubhamkrsahu/Fullstack-MERN-Expense-Tracker/projects)       | Development roadmap              |
 
 ---
 
