@@ -1,5 +1,8 @@
 # <div align="center">💰 MERN Fullstack Expense Tracker</div>
 
+> **Live demo:** [https://mern-expense-tracker-frontend-ershubhamkrsahu.vercel.app](https://mern-expense-tracker-frontend-ershubhamkrsahu.vercel.app)
+
+
 <div align="center">
 
 A comprehensive, full-stack personal finance management application built with the MERN stack (MongoDB, Express.js, React, Node.js). This application provides users with powerful tools to track expenses, manage income, visualize financial data, and gain insights into their spending habits through beautiful charts and analytics.
